@@ -1,0 +1,5 @@
+python dataset_generator.py
+
+python train_model.py
+
+streamlit run dashboard.py
